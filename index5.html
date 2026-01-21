@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let arr=[4,6,78,8,4,-2,-5,-8,-9]
+    let count=0;
+    let data=""
+    for(let i=0;i<arr.length;i++){
+        if(arr[i]<0){
+            count++;
+            data+=arr[i]+"-"
+        }
+    }
+    console.log( ` Số nguyên âm lần lượt là ${data} Có tổng là ${count} số nguyên âm `)
+</script>
+
+</body>
+</html>

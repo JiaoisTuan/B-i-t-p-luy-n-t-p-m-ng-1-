@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+<script>
+    let arr = [5, 12, 8, 20, 3, 10, 15, 7, 2, 30];
+    let count = 0;
+    let number =""
+
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] >= 10) {
+              count++
+            number+=arr[i] +"-"
+        }
+    }
+
+    console.log("Có " + count + " số nguyên >= 10 " +" những số lớn hơn 10 là " + number );
+
+</script>
+</body>
+</html>

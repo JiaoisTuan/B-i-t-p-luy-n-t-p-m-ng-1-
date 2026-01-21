@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<input type="text" id="number">
+<button onclick="myFunction()">Submit</button>
+<div id="result"></div>
+<script>
+    function myFunction() {
+        let data = ""
+        let number = document.getElementById("number").value;
+        let arr = number.split("")
+        arr.reverse()
+        data = arr.join("")
+
+        document.getElementById("result").innerHTML = data
+    }
+</script>
+</body>
+</html>
